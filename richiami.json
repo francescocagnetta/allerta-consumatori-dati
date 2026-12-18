@@ -68274,14 +68274,18 @@
    "pdf_urls": [
     "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/CARTELLO%20DI%20RICHIAMO_1797617536.pdf"
    ],
-   "verified": false,
-   "verified_by": null,
-   "product": null,
-   "lots": [],
-   "all_lots": false,
-   "expiry_dates": [],
-   "net_quantity": null,
-   "reason": null
+   "verified": true,
+   "verified_by": "human",
+   "product": "Te Fitne green tea 6x39.75g verde",
+   "lots": [
+    "TUTTI I LOTTI"
+   ],
+   "all_lots": true,
+   "expiry_dates": [
+    "TUTTI"
+   ],
+   "net_quantity": "39.75G",
+   "reason": "PRESENZA DI UN INGREDIENTE NOVEL FOODS\nPRESENCE OF A NOVEL FOOD INGRIDIENT"
   },
   {
    "id": "0792542a-0113-5f10-b75a-75fb2de457c8",
