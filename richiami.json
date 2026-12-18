@@ -68264,6 +68264,26 @@
    "reason": null
   },
   {
+   "id": "0780a1c1-d2af-5280-8ce9-d52204124b33",
+   "published": "2026-12-18",
+   "title": "TE FITNE GREEN TEA 6X39.75G VERDE",
+   "brand": "Fitne",
+   "reason_category": "Altro motivo di richiamo",
+   "is_revocation": false,
+   "notice_url": "https://www.salute.gov.it/new/ext-avviso-sicurezza-alimentare/te-fitne-green-tea-6x3975g-verde",
+   "pdf_urls": [
+    "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/CARTELLO%20DI%20RICHIAMO_1797617536.pdf"
+   ],
+   "verified": false,
+   "verified_by": null,
+   "product": null,
+   "lots": [],
+   "all_lots": false,
+   "expiry_dates": [],
+   "net_quantity": null,
+   "reason": null
+  },
+  {
    "id": "0792542a-0113-5f10-b75a-75fb2de457c8",
    "published": "2026-12-18",
    "title": "Sarde alla veneziana 250g",
@@ -68312,6 +68332,26 @@
    ],
    "net_quantity": "250g",
    "reason": "Ricevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine. Vedi RASFF 2026-10818"
+  },
+  {
+   "id": "4b5fad3f-cd12-5bc2-ab45-2c5c21d5f1eb",
+   "published": "2026-12-18",
+   "title": "Intaegratori alimentari vari",
+   "brand": "Licofarma",
+   "reason_category": "Altro motivo di richiamo",
+   "is_revocation": false,
+   "notice_url": "https://www.salute.gov.it/new/ext-avviso-sicurezza-alimentare/intaegratori-alimentari-vari",
+   "pdf_urls": [
+    "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Schede%20richiamo%20prodotti%20Licofarma_1797617420.pdf"
+   ],
+   "verified": false,
+   "verified_by": null,
+   "product": null,
+   "lots": [],
+   "all_lots": false,
+   "expiry_dates": [],
+   "net_quantity": null,
+   "reason": null
   },
   {
    "id": "6e893988-81f4-5b34-a9b9-132ab622685c",
