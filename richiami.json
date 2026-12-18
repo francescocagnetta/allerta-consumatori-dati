@@ -68274,14 +68274,18 @@
    "pdf_urls": [
     "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026486_26492%20Sarde%20venez%20porz%20ALI_1797608879.pdf"
    ],
-   "verified": false,
-   "verified_by": null,
-   "product": null,
-   "lots": [],
+   "verified": true,
+   "verified_by": "human",
+   "product": "Sarde alla veneziana 250g",
+   "lots": [
+    "26486-26492"
+   ],
    "all_lots": false,
-   "expiry_dates": [],
-   "net_quantity": null,
-   "reason": null
+   "expiry_dates": [
+    "28.11-1.12.2026"
+   ],
+   "net_quantity": "250g",
+   "reason": "Ricevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine. Vedi RASFF 2026-10818"
   },
   {
    "id": "3cfced63-e950-5b00-b97e-0d8d3ebee523",
@@ -68294,14 +68298,20 @@
    "pdf_urls": [
     "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026491%20e%2026492%20Sarde%20alla%20Veneziana%20porz%20CIA_1797608792.pdf"
    ],
-   "verified": false,
-   "verified_by": null,
-   "product": null,
-   "lots": [],
+   "verified": true,
+   "verified_by": "human",
+   "product": "Sarde alla veneziana 250g",
+   "lots": [
+    "26491",
+    "26492"
+   ],
    "all_lots": false,
-   "expiry_dates": [],
-   "net_quantity": null,
-   "reason": null
+   "expiry_dates": [
+    "30/12",
+    "31/12/2026"
+   ],
+   "net_quantity": "250g",
+   "reason": "Ricevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine. Vedi RASFF 2026-10818"
   },
   {
    "id": "6e893988-81f4-5b34-a9b9-132ab622685c",
@@ -68314,14 +68324,19 @@
    "pdf_urls": [
     "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026492%2026494%20Sarde%20alla%20Veneziana%20porz%20PAM_1797608107.pdf"
    ],
-   "verified": false,
-   "verified_by": null,
-   "product": null,
-   "lots": [],
+   "verified": true,
+   "verified_by": "human",
+   "product": "Sarde alla Veneziana 250g",
+   "lots": [
+    "26494",
+    "26492"
+   ],
    "all_lots": false,
-   "expiry_dates": [],
-   "net_quantity": null,
-   "reason": null
+   "expiry_dates": [
+    "2/1/27 31/12/26"
+   ],
+   "net_quantity": "250g",
+   "reason": "Ricevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine. Vedi RASFF 2026-10818"
   },
   {
    "id": "9a39a1dc-c9e4-5c84-8fc0-ad6fcb3021ec",
@@ -68334,14 +68349,21 @@
    "pdf_urls": [
     "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026491_26492_26493_26494%20Sarde%20veneziana%20porz%20CN_1797608210.pdf"
    ],
-   "verified": false,
-   "verified_by": null,
-   "product": null,
-   "lots": [],
+   "verified": true,
+   "verified_by": "human",
+   "product": "Sarde alla veneziana 250g",
+   "lots": [
+    "26491-26492-26493-26494"
+   ],
    "all_lots": false,
-   "expiry_dates": [],
-   "net_quantity": null,
-   "reason": null
+   "expiry_dates": [
+    "30/11/2026",
+    "31/12/2026",
+    "01/01/2027",
+    "02/01/2027"
+   ],
+   "net_quantity": "250g",
+   "reason": "Ricevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine. Vedi RASFF 2026-10818"
   },
   {
    "id": "ab9b0b57-168c-573e-b453-066cc99b0f1b",
@@ -68378,14 +68400,18 @@
    "pdf_urls": [
     "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026482%20Sarde%20alla%20Veneziana%202kg_1797609054.pdf"
    ],
-   "verified": false,
-   "verified_by": null,
-   "product": null,
-   "lots": [],
+   "verified": true,
+   "verified_by": "pdf_text",
+   "product": "Sarde alla veneziana 2kg",
+   "lots": [
+    "26482"
+   ],
    "all_lots": false,
-   "expiry_dates": [],
-   "net_quantity": null,
-   "reason": null
+   "expiry_dates": [
+    "29/12/2026"
+   ],
+   "net_quantity": "2kg",
+   "reason": "Ricevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine. Vedi RASFF 2026-10818"
   },
   {
    "id": "d1d9ce71-9b52-52f5-94ca-460124e5dfb9",
@@ -68398,14 +68424,19 @@
    "pdf_urls": [
     "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026482_26483%20Sarde%20alla%20veneziana%201kg_1797608966.pdf"
    ],
-   "verified": false,
-   "verified_by": null,
-   "product": null,
-   "lots": [],
+   "verified": true,
+   "verified_by": "human",
+   "product": "Sarde alla Veneziana 1kg",
+   "lots": [
+    "26482",
+    "26483"
+   ],
    "all_lots": false,
-   "expiry_dates": [],
-   "net_quantity": null,
-   "reason": null
+   "expiry_dates": [
+    "29/12- 30/12/26"
+   ],
+   "net_quantity": "1kg",
+   "reason": "Ricevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine. Vedi RASFF 2026-10818"
   }
  ]
 }
