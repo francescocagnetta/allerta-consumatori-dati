@@ -68262,6 +68262,150 @@
    "expiry_dates": [],
    "net_quantity": null,
    "reason": null
+  },
+  {
+   "id": "0792542a-0113-5f10-b75a-75fb2de457c8",
+   "published": "2026-12-18",
+   "title": "Sarde alla veneziana 250g",
+   "brand": "I Freschissimi",
+   "reason_category": "Altro motivo di richiamo",
+   "is_revocation": false,
+   "notice_url": "https://www.salute.gov.it/new/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-250g-3",
+   "pdf_urls": [
+    "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026486_26492%20Sarde%20venez%20porz%20ALI_1797608879.pdf"
+   ],
+   "verified": false,
+   "verified_by": null,
+   "product": null,
+   "lots": [],
+   "all_lots": false,
+   "expiry_dates": [],
+   "net_quantity": null,
+   "reason": null
+  },
+  {
+   "id": "3cfced63-e950-5b00-b97e-0d8d3ebee523",
+   "published": "2026-12-18",
+   "title": "Sarde alla veneziana 250g",
+   "brand": "Scelto da Noi",
+   "reason_category": "Altro motivo di richiamo",
+   "is_revocation": false,
+   "notice_url": "https://www.salute.gov.it/new/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-250g-2",
+   "pdf_urls": [
+    "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026491%20e%2026492%20Sarde%20alla%20Veneziana%20porz%20CIA_1797608792.pdf"
+   ],
+   "verified": false,
+   "verified_by": null,
+   "product": null,
+   "lots": [],
+   "all_lots": false,
+   "expiry_dates": [],
+   "net_quantity": null,
+   "reason": null
+  },
+  {
+   "id": "6e893988-81f4-5b34-a9b9-132ab622685c",
+   "published": "2026-12-18",
+   "title": "Sarde alla Veneziana 250g",
+   "brand": "Fresche Bontà",
+   "reason_category": "Altro motivo di richiamo",
+   "is_revocation": false,
+   "notice_url": "https://www.salute.gov.it/new/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-250g",
+   "pdf_urls": [
+    "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026492%2026494%20Sarde%20alla%20Veneziana%20porz%20PAM_1797608107.pdf"
+   ],
+   "verified": false,
+   "verified_by": null,
+   "product": null,
+   "lots": [],
+   "all_lots": false,
+   "expiry_dates": [],
+   "net_quantity": null,
+   "reason": null
+  },
+  {
+   "id": "9a39a1dc-c9e4-5c84-8fc0-ad6fcb3021ec",
+   "published": "2026-12-18",
+   "title": "Sarde alla veneziana 250g",
+   "brand": "Cucina Nostrana Srl Unipersonale",
+   "reason_category": "Altro motivo di richiamo",
+   "is_revocation": false,
+   "notice_url": "https://www.salute.gov.it/new/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-250g-0",
+   "pdf_urls": [
+    "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026491_26492_26493_26494%20Sarde%20veneziana%20porz%20CN_1797608210.pdf"
+   ],
+   "verified": false,
+   "verified_by": null,
+   "product": null,
+   "lots": [],
+   "all_lots": false,
+   "expiry_dates": [],
+   "net_quantity": null,
+   "reason": null
+  },
+  {
+   "id": "ab9b0b57-168c-573e-b453-066cc99b0f1b",
+   "published": "2026-12-18",
+   "title": "Sarde alla veneziana 250g",
+   "brand": "La Gastronomica",
+   "reason_category": "Altro motivo di richiamo",
+   "is_revocation": false,
+   "notice_url": "https://www.salute.gov.it/new/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-250g-1",
+   "pdf_urls": [
+    "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026491%20Sarde%20alla%20Venez%20por%20LG_LANDO_1797608312.pdf"
+   ],
+   "verified": true,
+   "verified_by": "pdf_text",
+   "product": "Sarde alla veneziana 250g",
+   "lots": [
+    "26491"
+   ],
+   "all_lots": false,
+   "expiry_dates": [
+    "30/12/2026"
+   ],
+   "net_quantity": "250g",
+   "reason": "Ricevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine. Vedi RASFF 2026-10818"
+  },
+  {
+   "id": "c255d0d6-beab-5993-9ec7-1f9881317c1c",
+   "published": "2026-12-18",
+   "title": "Sarde alla veneziana 2kg",
+   "brand": "Cucina Nostrana Srl Unipersonale",
+   "reason_category": "Altro motivo di richiamo",
+   "is_revocation": false,
+   "notice_url": "https://www.salute.gov.it/new/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-2kg",
+   "pdf_urls": [
+    "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026482%20Sarde%20alla%20Veneziana%202kg_1797609054.pdf"
+   ],
+   "verified": false,
+   "verified_by": null,
+   "product": null,
+   "lots": [],
+   "all_lots": false,
+   "expiry_dates": [],
+   "net_quantity": null,
+   "reason": null
+  },
+  {
+   "id": "d1d9ce71-9b52-52f5-94ca-460124e5dfb9",
+   "published": "2026-12-18",
+   "title": "Sarde alla Veneziana 1kg",
+   "brand": "Cucina Nostrana Srl Unipersonale",
+   "reason_category": "Altro motivo di richiamo",
+   "is_revocation": false,
+   "notice_url": "https://www.salute.gov.it/new/ext-avviso-sicurezza-alimentare/sarde-alla-veneziana-1kg",
+   "pdf_urls": [
+    "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%2026482_26483%20Sarde%20alla%20veneziana%201kg_1797608966.pdf"
+   ],
+   "verified": false,
+   "verified_by": null,
+   "product": null,
+   "lots": [],
+   "all_lots": false,
+   "expiry_dates": [],
+   "net_quantity": null,
+   "reason": null
   }
  ]
 }
