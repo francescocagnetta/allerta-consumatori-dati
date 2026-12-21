@@ -68481,6 +68481,66 @@
    ],
    "net_quantity": "1kg",
    "reason": "Ricevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine. Vedi RASFF 2026-10818"
+  },
+  {
+   "id": "61dfbb73-c584-59c8-8342-1c496763561e",
+   "published": "2026-12-21",
+   "title": "Panettone artigianale veneziane",
+   "brand": "La Rosa s.r.l.",
+   "reason_category": "Richiamo per rischio presenza di allergeni",
+   "is_revocation": false,
+   "notice_url": "https://www.salute.gov.it/new/ext-avviso-sicurezza-alimentare/panettone-artigianale-veneziane",
+   "pdf_urls": [
+    "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%20panettoni%20artigianali_La%20rosa%20s.r.l._Assenza%20MANDORLE%20in%20etichetta_1797867833.pdf"
+   ],
+   "verified": false,
+   "verified_by": null,
+   "product": null,
+   "lots": [],
+   "all_lots": false,
+   "expiry_dates": [],
+   "net_quantity": null,
+   "reason": null
+  },
+  {
+   "id": "fa2d5477-d7e2-5f2d-88e8-ff74ef6e1b0e",
+   "published": "2026-12-21",
+   "title": "Panettoni artigianali (5 diverse varietà)",
+   "brand": "La Rosa s.r.l.",
+   "reason_category": "Richiamo per rischio presenza di allergeni",
+   "is_revocation": false,
+   "notice_url": "https://www.salute.gov.it/new/ext-avviso-sicurezza-alimentare/panettoni-artigianali-5-diverse-varieta",
+   "pdf_urls": [
+    "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%20panettoni%20artigianali_La%20rosa%20s.r.l._Assenza%20SOIA%20in%20etichetta_1797868386.pdf"
+   ],
+   "verified": false,
+   "verified_by": null,
+   "product": null,
+   "lots": [],
+   "all_lots": false,
+   "expiry_dates": [],
+   "net_quantity": null,
+   "reason": null
+  },
+  {
+   "id": "ff1f338b-3500-52c6-b317-41364443fc0d",
+   "published": "2026-12-21",
+   "title": "Panettone artigianale ai frutti di bosco",
+   "brand": "La Rosa s.r.l.",
+   "reason_category": "Richiamo per rischio presenza di allergeni",
+   "is_revocation": false,
+   "notice_url": "https://www.salute.gov.it/new/ext-avviso-sicurezza-alimentare/panettone-artigianale-ai-frutti-di-bosco",
+   "pdf_urls": [
+    "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%20panettoni%20artigianali_La%20rosa%20s.r.l._Assenza%20SOIA%20e%20MANDORLE%20in%20etichetta_1797867682.pdf"
+   ],
+   "verified": false,
+   "verified_by": null,
+   "product": null,
+   "lots": [],
+   "all_lots": false,
+   "expiry_dates": [],
+   "net_quantity": null,
+   "reason": null
   }
  ]
 }
