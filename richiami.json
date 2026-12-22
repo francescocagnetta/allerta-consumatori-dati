@@ -68541,6 +68541,26 @@
    "expiry_dates": [],
    "net_quantity": null,
    "reason": null
+  },
+  {
+   "id": "87ca78a1-5585-5bd1-9ce0-af1c1deecda5",
+   "published": "2026-12-22",
+   "title": "MILLEFOGLIE,KONAFA,BASBUSA, FATIR,BARAH,BAKLAVA,GATEAU,SHABAKIA",
+   "brand": "Al Momtaz S.A.S. di Sayed Mohamed Ibrahim Aly",
+   "reason_category": "Richiamo per rischio microbiologico",
+   "is_revocation": false,
+   "notice_url": "https://www.salute.gov.it/new/ext-avviso-sicurezza-alimentare/millefogliekonafabasbusa-fatirbarahbaklavagateaushabakia",
+   "pdf_urls": [
+    "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo_prodotti_AL_MOMTAZ_1797944921.pdf"
+   ],
+   "verified": false,
+   "verified_by": null,
+   "product": null,
+   "lots": [],
+   "all_lots": false,
+   "expiry_dates": [],
+   "net_quantity": null,
+   "reason": null
   }
  ]
 }
