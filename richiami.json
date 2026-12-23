@@ -68593,14 +68593,18 @@
    "pdf_urls": [
     "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Cartello_richiamo%20MOMTAZ_1798040461.pdf"
    ],
-   "verified": false,
-   "verified_by": null,
-   "product": null,
-   "lots": [],
+   "verified": true,
+   "verified_by": "human",
+   "product": "Prodotti dolciari da forno fini *",
+   "lots": [
+    "TUTTI I LOTTI DAL 16/10/2026"
+   ],
    "all_lots": false,
-   "expiry_dates": [],
-   "net_quantity": null,
-   "reason": null
+   "expiry_dates": [
+    "TUTTE"
+   ],
+   "net_quantity": "FORMATI VARI",
+   "reason": "CONTAMINAZIONE DA ESCREMENTI DI TOPO"
   },
   {
    "id": "f2644e2b-426d-5471-a127-f61d9c4043f7",
