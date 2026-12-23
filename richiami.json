@@ -68535,15 +68535,39 @@
    "reason": "Ricevuta segnalazione da parte del ns fornitore relativa al superamento dei limiti di istamina nelle sardine. Vedi RASFF 2026-10818"
   },
   {
-   "id": "87ca78a1-5585-5bd1-9ce0-af1c1deecda5",
-   "published": "2026-12-22",
-   "title": "MILLEFOGLIE,KONAFA,BASBUSA, FATIR,BARAH,BAKLAVA,GATEAU,SHABAKIA",
-   "brand": "Al Momtaz S.A.S. di Sayed Mohamed Ibrahim Aly",
-   "reason_category": "Richiamo per rischio microbiologico",
+   "id": "3cb9ffcf-e2f1-5dfa-95b9-55f537ec9321",
+   "published": "2026-12-23",
+   "title": "Pan di zenzero 25 g (omini singoli)",
+   "brand": "Farina & Passione",
+   "reason_category": "Richiamo per rischio presenza di allergeni",
    "is_revocation": false,
-   "notice_url": "https://www.salute.gov.it/new/ext-avviso-sicurezza-alimentare/millefogliekonafabasbusa-fatirbarahbaklavagateaushabakia",
+   "notice_url": "https://www.salute.gov.it/new/ext-avviso-sicurezza-alimentare/pan-di-zenzero-25-g-omini-singoli",
    "pdf_urls": [
-    "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo_prodotti_AL_MOMTAZ_1797944921.pdf"
+    "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo_PdZ_1798031328.pdf"
+   ],
+   "verified": true,
+   "verified_by": "pdf_text",
+   "product": "Pan di zenzero 25 g (omini singoli)",
+   "lots": [
+    "181226"
+   ],
+   "all_lots": false,
+   "expiry_dates": [
+    "18/03/2027"
+   ],
+   "net_quantity": "25 g",
+   "reason": "Assenza accidentale dell'etichetta riportante le informazioni obbligatorie, compresa l'indicazione degli allergeni. La non conformità riguarda 18 confezioni appartenenti al medesimo lotto, commercializzate esclusivamente nella mattinata del 20/12/2026 presso il mercato di Milano, via Solari 40. Si riporta nel presente avviso l'etichetta completa del prodotto."
+  },
+  {
+   "id": "f2644e2b-426d-5471-a127-f61d9c4043f7",
+   "published": "2026-12-23",
+   "title": "XZL GELATINA ALLA FRUTTA MIX",
+   "brand": "XZL",
+   "reason_category": "Altro motivo di richiamo",
+   "is_revocation": false,
+   "notice_url": "https://www.salute.gov.it/new/ext-avviso-sicurezza-alimentare/xzl-gelatina-alla-frutta-mix",
+   "pdf_urls": [
+    "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Cartello%20richiamo%20XZL%20Gelatina%20alla%20frutta%20mix_1798031326.pdf"
    ],
    "verified": false,
    "verified_by": null,
