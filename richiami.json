@@ -68559,6 +68559,50 @@
    "reason": "Assenza accidentale dell'etichetta riportante le informazioni obbligatorie, compresa l'indicazione degli allergeni. La non conformità riguarda 18 confezioni appartenenti al medesimo lotto, commercializzate esclusivamente nella mattinata del 20/12/2026 presso il mercato di Milano, via Solari 40. Si riporta nel presente avviso l'etichetta completa del prodotto."
   },
   {
+   "id": "5cd95ef1-c6e3-50d0-bdde-4a28495695ec",
+   "published": "2026-12-23",
+   "title": "Panettone Bianco 800g",
+   "brand": "Duca Moscati",
+   "reason_category": "Richiamo per rischio presenza di allergeni",
+   "is_revocation": false,
+   "notice_url": "https://www.salute.gov.it/new/ext-avviso-sicurezza-alimentare/panettone-bianco-800g",
+   "pdf_urls": [
+    "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/2026_12_22%20_%20Panettone%20Basso%20bianco%20800g%20_%20Paluani_1798040589.pdf"
+   ],
+   "verified": true,
+   "verified_by": "pdf_text",
+   "product": "Panettone Bianco 800g",
+   "lots": [
+    "Tutti i lotti con T.M.C 30/04/2027"
+   ],
+   "all_lots": false,
+   "expiry_dates": [
+    "30/04/2027"
+   ],
+   "net_quantity": "800g",
+   "reason": "Assenza, in etichetta, dell'informazione sulla possibile presenza degli allergeni \"Frutta a guscio\", \"Soia\" e \"Senape\"."
+  },
+  {
+   "id": "93389582-f58a-54cd-9768-f6b3503fe7ad",
+   "published": "2026-12-23",
+   "title": "PRODOTTI DOLCIARI DA FORNO FINI *",
+   "brand": "Al Momtaz",
+   "reason_category": "Altro motivo di richiamo",
+   "is_revocation": false,
+   "notice_url": "https://www.salute.gov.it/new/ext-avviso-sicurezza-alimentare/prodotti-dolciari-da-forno-fini",
+   "pdf_urls": [
+    "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Cartello_richiamo%20MOMTAZ_1798040461.pdf"
+   ],
+   "verified": false,
+   "verified_by": null,
+   "product": null,
+   "lots": [],
+   "all_lots": false,
+   "expiry_dates": [],
+   "net_quantity": null,
+   "reason": null
+  },
+  {
    "id": "f2644e2b-426d-5471-a127-f61d9c4043f7",
    "published": "2026-12-23",
    "title": "XZL GELATINA ALLA FRUTTA MIX",
@@ -68569,14 +68613,18 @@
    "pdf_urls": [
     "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Cartello%20richiamo%20XZL%20Gelatina%20alla%20frutta%20mix_1798031326.pdf"
    ],
-   "verified": false,
-   "verified_by": null,
-   "product": null,
-   "lots": [],
-   "all_lots": false,
-   "expiry_dates": [],
-   "net_quantity": null,
-   "reason": null
+   "verified": true,
+   "verified_by": "human",
+   "product": "Xzl gelatina alla frutta mix",
+   "lots": [
+    "TUTTI I LOTTI"
+   ],
+   "all_lots": true,
+   "expiry_dates": [
+    "Tutte le date"
+   ],
+   "net_quantity": "495 g",
+   "reason": "Presenza in etichetta di additivi non consentiti: E407 (carragenina), E401 (alginato di sodio), E952 (ciclammati)."
   }
  ]
 }
