@@ -68678,14 +68678,18 @@
    "pdf_urls": [
     "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo_Abrus_1798141936.pdf"
    ],
-   "verified": false,
-   "verified_by": null,
-   "product": null,
-   "lots": [],
+   "verified": true,
+   "verified_by": "human",
+   "product": "Grinder four peppers",
+   "lots": [
+    "21426"
+   ],
    "all_lots": false,
-   "expiry_dates": [],
-   "net_quantity": null,
-   "reason": null
+   "expiry_dates": [
+    "18 MESI"
+   ],
+   "net_quantity": "MACINAPEPE 4 PEPPERS 160 GR",
+   "reason": "POSSIBILE CONTAMINAZIONE CON PIANTA VELENOSA (SEMI DI ABRUS PRECATORIUS)"
   }
  ]
 }
