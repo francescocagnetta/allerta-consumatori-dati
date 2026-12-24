@@ -68666,6 +68666,26 @@
    ],
    "net_quantity": "6 uova in scatoline di cartone",
    "reason": "Presenza di Salmonella Typhimurium in allevamento, rilevata in autocontrollo."
+  },
+  {
+   "id": "d90bd1af-4920-5796-8f25-3901ffaec4fb",
+   "published": "2026-12-24",
+   "title": "GRINDER FOUR PEPPERS",
+   "brand": "El Avion",
+   "reason_category": "Richiamo per rischio chimico",
+   "is_revocation": false,
+   "notice_url": "https://www.salute.gov.it/new/ext-avviso-sicurezza-alimentare/grinder-four-peppers",
+   "pdf_urls": [
+    "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo_Abrus_1798141936.pdf"
+   ],
+   "verified": false,
+   "verified_by": null,
+   "product": null,
+   "lots": [],
+   "all_lots": false,
+   "expiry_dates": [],
+   "net_quantity": null,
+   "reason": null
   }
  ]
 }
