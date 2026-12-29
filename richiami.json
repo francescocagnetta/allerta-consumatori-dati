@@ -68726,14 +68726,19 @@
    "pdf_urls": [
     "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Cartello%20di%20richiamo%20baguette%20ONE%20S.R.L._1798567500.pdf"
    ],
-   "verified": false,
-   "verified_by": null,
-   "product": null,
-   "lots": [],
+   "verified": true,
+   "verified_by": "human",
+   "product": "Baguette",
+   "lots": [
+    "DAL 19/12 FINO AL 26/12/26"
+   ],
    "all_lots": false,
-   "expiry_dates": [],
-   "net_quantity": null,
-   "reason": null
+   "expiry_dates": [
+    "19/12",
+    "26/12"
+   ],
+   "net_quantity": "1 PEZZO 400g - 220g",
+   "reason": "MANCATA PRESENZA DELL'INDICAZIONE DELL'ALLERGENE LATTE E MANCATA EVIDENZIAZIONE DELL'ALLERGENE LATTE."
   }
  ]
 }
