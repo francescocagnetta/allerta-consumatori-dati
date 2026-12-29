@@ -68714,6 +68714,26 @@
    ],
    "net_quantity": "3 Tubi 28 gr",
    "reason": "possibile presenze di semi di Abrus Precatorius"
+  },
+  {
+   "id": "e6c1756c-efa6-5d59-869d-bbb765ed5795",
+   "published": "2026-12-29",
+   "title": "Baguette",
+   "brand": "One SRL",
+   "reason_category": "Richiamo per rischio presenza di allergeni",
+   "is_revocation": false,
+   "notice_url": "https://www.salute.gov.it/new/ext-avviso-sicurezza-alimentare/baguette",
+   "pdf_urls": [
+    "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Cartello%20di%20richiamo%20baguette%20ONE%20S.R.L._1798567500.pdf"
+   ],
+   "verified": false,
+   "verified_by": null,
+   "product": null,
+   "lots": [],
+   "all_lots": false,
+   "expiry_dates": [],
+   "net_quantity": null,
+   "reason": null
   }
  ]
 }
