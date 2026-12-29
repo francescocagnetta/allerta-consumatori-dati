@@ -68690,6 +68690,26 @@
    ],
    "net_quantity": "MACINAPEPE 4 PEPPERS 160 GR",
    "reason": "POSSIBILE CONTAMINAZIONE CON PIANTA VELENOSA (SEMI DI ABRUS PRECATORIUS)"
+  },
+  {
+   "id": "a68fb139-e77e-53c6-bffa-f0df267690b4",
+   "published": "2026-12-29",
+   "title": "Gin & Tonic 3 tubi",
+   "brand": "Regional",
+   "reason_category": "Richiamo per rischio chimico",
+   "is_revocation": false,
+   "notice_url": "https://www.salute.gov.it/new/ext-avviso-sicurezza-alimentare/gin-tonic-3-tubi",
+   "pdf_urls": [
+    "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%20Regional%20Gin%20e%20Tonic%203%20tubi%20ver%204_1798549695.pdf"
+   ],
+   "verified": false,
+   "verified_by": null,
+   "product": null,
+   "lots": [],
+   "all_lots": false,
+   "expiry_dates": [],
+   "net_quantity": null,
+   "reason": null
   }
  ]
 }
