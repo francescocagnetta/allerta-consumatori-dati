@@ -68702,14 +68702,18 @@
    "pdf_urls": [
     "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/Richiamo%20Regional%20Gin%20e%20Tonic%203%20tubi%20ver%204_1798549695.pdf"
    ],
-   "verified": false,
-   "verified_by": null,
-   "product": null,
-   "lots": [],
+   "verified": true,
+   "verified_by": "human",
+   "product": "Gin & Tonic 3 tubi",
+   "lots": [
+    "L 6220901"
+   ],
    "all_lots": false,
-   "expiry_dates": [],
-   "net_quantity": null,
-   "reason": null
+   "expiry_dates": [
+    "31/05/2028"
+   ],
+   "net_quantity": "3 Tubi 28 gr",
+   "reason": "possibile presenze di semi di Abrus Precatorius"
   }
  ]
 }
