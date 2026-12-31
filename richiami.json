@@ -68751,14 +68751,18 @@
    "pdf_urls": [
     "https://www.salute.gov.it/new/sites/default/files/external_data/avvisi_sicurezza_alimentare/PRODOTTO%20NON%20CONFORME_1798722492.pdf"
    ],
-   "verified": false,
-   "verified_by": null,
-   "product": null,
-   "lots": [],
+   "verified": true,
+   "verified_by": "human",
+   "product": "Delief Gelatina con edulcoranti 120g*60 (gusto mango)",
+   "lots": [
+    "60202-2HG032026"
+   ],
    "all_lots": false,
-   "expiry_dates": [],
-   "net_quantity": null,
-   "reason": null
+   "expiry_dates": [
+    "22/03/2028"
+   ],
+   "net_quantity": "120g",
+   "reason": "Il prodotto in oggetto non è conforme alla vendita in quanto presenta allergeni non dichiarati sopra etichetta in lingua italiana , che non permette il consumo, è necessario procedere con il ritiro del prodotto."
   }
  ]
 }
